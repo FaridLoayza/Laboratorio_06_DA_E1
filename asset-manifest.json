@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/FaridLoayza/Laboratorio_06_DA_E1/static/css/main.e6c13ad2.css",
+    "main.js": "/FaridLoayza/Laboratorio_06_DA_E1/static/js/main.4aa2bad7.js",
+    "static/js/453.62e4d4cc.chunk.js": "/FaridLoayza/Laboratorio_06_DA_E1/static/js/453.62e4d4cc.chunk.js",
+    "index.html": "/FaridLoayza/Laboratorio_06_DA_E1/index.html",
+    "main.e6c13ad2.css.map": "/FaridLoayza/Laboratorio_06_DA_E1/static/css/main.e6c13ad2.css.map",
+    "main.4aa2bad7.js.map": "/FaridLoayza/Laboratorio_06_DA_E1/static/js/main.4aa2bad7.js.map",
+    "453.62e4d4cc.chunk.js.map": "/FaridLoayza/Laboratorio_06_DA_E1/static/js/453.62e4d4cc.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.4aa2bad7.js"
+  ]
+}
